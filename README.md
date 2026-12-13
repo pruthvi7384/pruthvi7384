@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Pruthviraj Rajput</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=true&lines=Software+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=true&lines=Senior+Software+Engineer" alt="Typing SVG" />
 </p>
 
 ---
 
 ### 🧑‍💼 About Me
 
-- 🔭 Currently working as a **Software Engineer** in the **Banking Sector**
+- 🔭 Currently working as a **Senior Software Engineer** in the **Auto Mobile and Banking Sector**
 - 🧱 Building **secure middleware microservices** using Java, Quarkus, and Spring Boot
 - 📬 Experience with **IBM MQ, AMQP, TCP/IP, gRPC** for financial message processing
 - ⚙️ Developing **fault-tolerant**, **event-driven**, and **reactive architectures**
